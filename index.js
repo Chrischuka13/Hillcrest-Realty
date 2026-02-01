@@ -6,6 +6,8 @@ const PORT = process.env.PORT || 4000
 const mongoose = require("mongoose")
 const user = require("./routes/formRoute")
 
+
+app.use(cors())
 app.use(express.json())
 app.use("/", user)
 app.get('/', (req, res)=>{
